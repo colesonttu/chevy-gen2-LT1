@@ -10,7 +10,7 @@ This is a knowledge base concerning the Chevrolet LT-1 (Generation 2) engine, re
 - [[Engine Block|Engine Block]]
 - [[Rotating Assembly|Rotating Assembly]]
 - [[Heads|Heads]]
-- [[Valvetrain|Valvetrain]]
+- [[valvetrain/index|Valvetrain]]
 - [[Air and Fuel|Air and Fuel]]
 - [[Ignition and Electronics|Ignition and Electronics]]
 
