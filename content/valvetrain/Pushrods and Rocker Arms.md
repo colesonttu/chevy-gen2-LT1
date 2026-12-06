@@ -5,7 +5,7 @@ title: Pushrods and Rocker Arms
 
 In the overhead valve engine design, valves are actuated via lifter, pushrod and rocker arm. The pushrod is a metal rod connecting the lifter and rocker arm, thereby actuating the valves. Rocker arms transfer the linear motion of a pushrod across a fulcrum to open and close the [[Valves]]. The lobes on the [[Camshaft]] make contact with the lifters in synchronization with all cylinders in the [[Engine Block]].
 
-![(https://cdn11.bigcommerce.com/s-suajoeravj/images/stencil/640w/products/45423/6609/ph_32822__51262.1700344815.jpg?c=1)]
+![[(https://cdn11.bigcommerce.com/s-suajoeravj/images/stencil/640w/products/45423/6609/ph_32822__51262.1700344815.jpg?c=1)]]
 A set of pushrods and rocker arms.
 
 ## Rocker Arm Construction

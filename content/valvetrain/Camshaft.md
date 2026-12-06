@@ -26,3 +26,7 @@ The camshaft is installed directly into the [[Engine Block]]; inside the LT1, it
 ## Features unique to LT1
 
 Unlike other automotive camshafts, the LT1 camshafts feature a sprocket on the front used to drive the water pump for the coolant system.
+
+![[waterpumpsprocket.jpg]]
+
+Pictured in the center is the sprocket connecting the water pump to the camshaft.
