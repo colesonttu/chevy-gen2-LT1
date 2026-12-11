@@ -1,5 +1,6 @@
 ---
 title: Chevy Gen 2 LT1 Knowledge Base
+date: 2026-11-08
 ---
 ## Description
 

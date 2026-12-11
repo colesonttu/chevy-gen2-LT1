@@ -1,5 +1,6 @@
 ---
 title: Camshaft
+date: 2026-11-29
 ---
 ## Description
 
